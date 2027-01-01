@@ -9,4 +9,6 @@ Thank you! The full licence texts are in the program, in the file `THIRD-PARTY-N
 | .NET and WPF 10 | MIT | [github.com/dotnet](https://github.com/dotnet) |
 | CommunityToolkit.Mvvm 8.4.0 | MIT | [github.com/CommunityToolkit](https://github.com/CommunityToolkit/dotnet) |
 
+LibVLC itself contains libraries of other people, among them FFmpeg, dav1d, libass, FreeType, HarfBuzz, Opus, Vorbis and libvpx. All of them are named in the same file, with their licences. This software is based in part on the work of the FreeType Team and of the Independent JPEG Group.
+
 LibVLC and LibVLCSharp are used unchanged and lie beside RepoWatch as files of their own, so you can replace them: the folder `libvlc`, and `LibVLCSharp.dll`. An update of RepoWatch puts the original files back.

@@ -1,6 +1,6 @@
 # Copyright
 
-© 2026 RepoWatch. All rights reserved.
+© 2026–2027 RepoWatch. All rights reserved.
 
 RepoWatch is not open-source software, and this page gives no open-source licence.
 
